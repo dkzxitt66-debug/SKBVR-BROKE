@@ -1,3 +1,4 @@
+<img width="558" height="488" alt="skbvr logo" src="https://github.com/user-attachments/assets/428cf987-855c-40b1-8d7b-add211cbd750" />
 # SKBVR-BROKE
 SKBVR is a repository for root and broke vr, mods on standoalone and more.
 # SKBVR 📱
